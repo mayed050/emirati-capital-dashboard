@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-22T22:31:08.329Z",
+  "updatedAt": "2026-12-23T02:50:55.984Z",
   "source": "Yahoo Finance (DFM: 20/21) + TradingView (ADX: 20/22)",
   "quotes": {
     "DEWA": {
@@ -16,7 +16,7 @@
       "tradeValue": 5190499.47,
       "trades": 830,
       "marketCap": 149500000000,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "SALIK": {
@@ -32,7 +32,7 @@
       "tradeValue": 13403627.6,
       "trades": 980,
       "marketCap": 45750000000,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "TALABAT": {
@@ -48,7 +48,7 @@
       "tradeValue": 11436137.24,
       "trades": 1850,
       "marketCap": 27014359125.53,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "DIB": {
@@ -64,7 +64,7 @@
       "tradeValue": 46959910,
       "trades": 512,
       "marketCap": 72407443770.31,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "EMIRATESNBD": {
@@ -80,7 +80,7 @@
       "tradeValue": 73145986.06,
       "trades": 920,
       "marketCap": 232577147675.66,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "DU": {
@@ -96,7 +96,7 @@
       "tradeValue": 18386208.9,
       "trades": 340,
       "marketCap": 69353461631.94,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "EMPOWER": {
@@ -112,7 +112,7 @@
       "tradeValue": 4102845.98,
       "trades": 168,
       "marketCap": 16700000000,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "EMAAR": {
@@ -128,7 +128,7 @@
       "tradeValue": 194422147.98,
       "trades": 1420,
       "marketCap": 128516004404.08,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "TECOM": {
@@ -144,7 +144,7 @@
       "tradeValue": 1420140.05,
       "trades": 52,
       "marketCap": 17150000000,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "NMDCENR": {
@@ -160,7 +160,7 @@
       "tradeValue": 2825396.64,
       "trades": 112,
       "marketCap": 13078634966.43,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "EAND": {
@@ -176,7 +176,7 @@
       "tradeValue": 53117049.7,
       "trades": 940,
       "marketCap": 222968415342.9,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "ADNOCDIST": {
@@ -192,7 +192,7 @@
       "tradeValue": 24578271.51,
       "trades": 420,
       "marketCap": 49918456250,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "ADNOCGAS": {
@@ -208,7 +208,7 @@
       "tradeValue": 151292825.83,
       "trades": 780,
       "marketCap": 278919539405.16,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "ADNOCDRILL": {
@@ -224,7 +224,7 @@
       "tradeValue": 20132287.87,
       "trades": 680,
       "marketCap": 96003178716.03,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "FAB": {
@@ -240,7 +240,7 @@
       "tradeValue": 90378006.11,
       "trades": 580,
       "marketCap": 243373423217.74,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "ADCB": {
@@ -256,7 +256,7 @@
       "tradeValue": 81826350.36,
       "trades": 840,
       "marketCap": 152375200404.56,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "ADIB": {
@@ -272,7 +272,7 @@
       "tradeValue": 57685257.2,
       "trades": 720,
       "marketCap": 87708726197.51,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "ADNIC": {
@@ -288,7 +288,7 @@
       "tradeValue": 7015.44,
       "trades": 4,
       "marketCap": 4512728184.07,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "EMAARDEV": {
@@ -304,7 +304,7 @@
       "tradeValue": 23133123.66,
       "trades": 412,
       "marketCap": 58480000000,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "MASQ": {
@@ -320,7 +320,7 @@
       "tradeValue": 61100.9,
       "trades": 12,
       "marketCap": 64175084617,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "AIRARABIA": {
@@ -336,7 +336,7 @@
       "tradeValue": 5590074.3,
       "trades": 460,
       "marketCap": 24733510000,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "PARKIN": {
@@ -352,7 +352,7 @@
       "tradeValue": 5210526.72,
       "trades": 370,
       "marketCap": 20640000000,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "DUBAIRESI": {
@@ -368,7 +368,7 @@
       "tradeValue": 5480884.11,
       "trades": 190,
       "marketCap": 17030000000,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "DIC": {
@@ -384,7 +384,7 @@
       "tradeValue": 3153963.84,
       "trades": 140,
       "marketCap": 17815962061.04,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "DFM": {
@@ -400,7 +400,7 @@
       "tradeValue": 5758088.32,
       "trades": 118,
       "marketCap": 12160000000,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "GULFNAV": {
@@ -432,7 +432,7 @@
       "tradeValue": 4334081.06,
       "trades": 178,
       "marketCap": 6074661233.15,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "ALEC": {
@@ -448,7 +448,7 @@
       "tradeValue": 6189626.1,
       "trades": 260,
       "marketCap": 7350000000,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "DTC": {
@@ -464,7 +464,7 @@
       "tradeValue": 3378026.13,
       "trades": 200,
       "marketCap": 6225000000,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "TABREED": {
@@ -480,7 +480,7 @@
       "tradeValue": 2224625.04,
       "trades": 55,
       "marketCap": 7511515625.29,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "Yahoo Finance Free Chart Live"
     },
     "IHC": {
@@ -496,7 +496,7 @@
       "tradeValue": 26347722.96,
       "trades": 8,
       "marketCap": 677136477943.55,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "TAQA": {
@@ -526,7 +526,7 @@
       "tradeValue": 28931048.81,
       "trades": 490,
       "marketCap": 75921936945.6,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "ALPHADHABI": {
@@ -542,7 +542,7 @@
       "tradeValue": 41597463.75,
       "trades": 590,
       "marketCap": 75077358009.31,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "ALDAR": {
@@ -558,7 +558,7 @@
       "tradeValue": 93736825.83,
       "trades": 700,
       "marketCap": 77870080373.14,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "MODON": {
@@ -574,7 +574,7 @@
       "tradeValue": 5450296.93,
       "trades": 76,
       "marketCap": 55489429672.1,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "ADNOCLS": {
@@ -590,7 +590,7 @@
       "tradeValue": 70061386.99,
       "trades": 940,
       "marketCap": 71131350599.7,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "FERTIGLB": {
@@ -606,7 +606,7 @@
       "tradeValue": 14554365.28,
       "trades": 390,
       "marketCap": 19642039835.96,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "2POINTZERO": {
@@ -622,7 +622,7 @@
       "tradeValue": 13559499.23,
       "trades": 360,
       "marketCap": 73845539908.34,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "ADPORTS": {
@@ -654,7 +654,7 @@
       "tradeValue": 13715846.73,
       "trades": 365,
       "marketCap": 22070089181.46,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "SIB": {
@@ -670,7 +670,7 @@
       "tradeValue": 10479951,
       "trades": 620,
       "marketCap": 13898929992.44,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     },
     "PRESIGHT": {
@@ -686,7 +686,7 @@
       "tradeValue": 6376529.18,
       "trades": 115,
       "marketCap": 20046328140.21,
-      "lastUpdated": "2026-12-22",
+      "lastUpdated": "2026-12-23",
       "source": "TradingView Scanner (15-minute delay)"
     }
   }
