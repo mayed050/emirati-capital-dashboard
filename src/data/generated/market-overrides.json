@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T00:30:05.103Z",
+  "updatedAt": "2026-12-26T06:32:18.337Z",
   "source": "Yahoo Finance (DFM: 20/21) + TradingView (ADX: 20/22)",
   "quotes": {
     "DEWA": {
@@ -175,7 +175,7 @@
       "volume": 117141,
       "tradeValue": 3022320.4,
       "trades": 940,
-      "marketCap": 225771747566.7,
+      "marketCap": 224382384292.27,
       "lastUpdated": "2026-12-26",
       "source": "TradingView Scanner (15-minute delay)"
     },
@@ -191,7 +191,7 @@
       "volume": 2380780,
       "tradeValue": 9461095,
       "trades": 420,
-      "marketCap": 49549535619.96,
+      "marketCap": 49674345412.64,
       "lastUpdated": "2026-12-26",
       "source": "TradingView Scanner (15-minute delay)"
     },
@@ -223,7 +223,7 @@
       "volume": 3141327,
       "tradeValue": 18725203.4,
       "trades": 680,
-      "marketCap": 94416200170.71,
+      "marketCap": 95374747001.5,
       "lastUpdated": "2026-12-26",
       "source": "TradingView Scanner (15-minute delay)"
     },
@@ -239,7 +239,7 @@
       "volume": 314749,
       "tradeValue": 6863664.69,
       "trades": 580,
-      "marketCap": 240534151659.33,
+      "marketCap": 240754627975.36,
       "lastUpdated": "2026-12-26",
       "source": "TradingView Scanner (15-minute delay)"
     },
@@ -255,7 +255,7 @@
       "volume": 469123,
       "tradeValue": 8946623.45,
       "trades": 840,
-      "marketCap": 151602431846,
+      "marketCap": 150812832866.92,
       "lastUpdated": "2026-12-26",
       "source": "TradingView Scanner (15-minute delay)"
     },
@@ -541,7 +541,7 @@
       "volume": 4853210,
       "tradeValue": 36198348.03,
       "trades": 590,
-      "marketCap": 73887469152.55,
+      "marketCap": 74586401615.19,
       "lastUpdated": "2026-12-26",
       "source": "TradingView Scanner (15-minute delay)"
     },
@@ -557,7 +557,7 @@
       "volume": 786400,
       "tradeValue": 7608627.94,
       "trades": 700,
-      "marketCap": 76151523634.23,
+      "marketCap": 76073015110.98,
       "lastUpdated": "2026-12-26",
       "source": "TradingView Scanner (15-minute delay)"
     },
@@ -573,7 +573,7 @@
       "volume": 830264,
       "tradeValue": 2777154.75,
       "trades": 76,
-      "marketCap": 54352994929.33,
+      "marketCap": 54679439039.71,
       "lastUpdated": "2026-12-26",
       "source": "TradingView Scanner (15-minute delay)"
     },
@@ -589,7 +589,7 @@
       "volume": 996624,
       "tradeValue": 9314214.94,
       "trades": 940,
-      "marketCap": 69366262438.94,
+      "marketCap": 69144639922.59,
       "lastUpdated": "2026-12-26",
       "source": "TradingView Scanner (15-minute delay)"
     },
@@ -621,7 +621,7 @@
       "volume": 784494,
       "tradeValue": 1629266.12,
       "trades": 360,
-      "marketCap": 71437908447.82,
+      "marketCap": 71783018798.22,
       "lastUpdated": "2026-12-26",
       "source": "TradingView Scanner (15-minute delay)"
     },
