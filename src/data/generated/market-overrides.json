@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-29T11:34:48.081Z",
+  "updatedAt": "2026-12-29T19:04:43.987Z",
   "source": "Yahoo Finance (DFM: 20/21) + TradingView (ADX: 20/22)",
   "quotes": {
     "DEWA": {
@@ -380,8 +380,8 @@
       "low": 4.15,
       "high52": 4.35,
       "low52": 3.24,
-      "volume": 1106350,
-      "tradeValue": 4613479.5,
+      "volume": 1113074,
+      "tradeValue": 4641518.58,
       "trades": 140,
       "marketCap": 17730921669.34,
       "lastUpdated": "2026-12-29",
@@ -444,8 +444,8 @@
       "low": 1.435,
       "high52": 1.85,
       "low52": 1.155,
-      "volume": 2770796,
-      "tradeValue": 4017654.2,
+      "volume": 2767700,
+      "tradeValue": 4013165,
       "trades": 260,
       "marketCap": 7250000000,
       "lastUpdated": "2026-12-29",
