@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T05:52:57.707Z",
+  "updatedAt": "2027-01-02T12:49:15.635Z",
   "source": "Yahoo Finance (DFM: 20/21) + TradingView (ADX: 20/22)",
   "quotes": {
     "DEWA": {
@@ -426,7 +426,7 @@
       "changePercent": -0.6024,
       "high": 1.66,
       "low": 1.645,
-      "high52": 2.34,
+      "high52": 2.33,
       "low52": 1.475,
       "volume": 1188360,
       "tradeValue": 1960794,
